@@ -8,3 +8,5 @@ imbalanced-learn
 streamlit
 gradio
 requests
+matplotlib
+seaborn
