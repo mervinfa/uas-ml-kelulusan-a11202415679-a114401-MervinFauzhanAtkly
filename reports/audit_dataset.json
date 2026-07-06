@@ -1,0 +1,15 @@
+{
+    "total_rows_raw": 3630,
+    "total_rows_after_smote": 4418,
+    "total_columns": 38,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "target_distribution_before": {
+        "Graduate": 2209,
+        "Dropout": 1421
+    },
+    "target_distribution_after_smote": {
+        "0": 2209,
+        "1": 2209
+    }
+}

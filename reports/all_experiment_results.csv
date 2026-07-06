@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall,Macro-F1,Balanced_Accuracy
+KNN Baseline,0.8495,0.8507,0.8495,0.8494,0.8495
+KNN Optimized,0.845,0.8475,0.845,0.8448,0.845
+Naive Bayes Baseline,0.8111,0.823,0.8111,0.8093,0.8111
+Naive Bayes Optimized,0.8111,0.823,0.8111,0.8093,0.8111
+SVM Baseline,0.836,0.8515,0.836,0.8341,0.836
+SVM Optimized,0.8405,0.8512,0.8405,0.8393,0.8405
