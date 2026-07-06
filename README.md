@@ -47,6 +47,24 @@ Sangat cocok untuk pengujian *input-output* model secara instan.
 
 ---
 
+Panduan Pengujian Menggunakan Docker Container
+Membangun Image Proyek:
+
+Bash
+docker build -t ews-udinus-app .
+Menjalankan Container:
+
+Bash
+docker run -d -p 8000:8000 -p 8501:8501 --name kontainer-ews ews-udinus-app
+
+📂 Pemetaan Struktur Berkas Sentral
+    api_fastapi.py     -> Server sentral Backend REST API (Tempat validasi tipe data Pydantic).
+    app_streamlit.py   -> Frontend UI utama ( Dilengkapi Tab Formulir & Tab Grafik Analitik).
+    app_gradio.py      -> Frontend UI alternatif untuk demonstrasi input-output cepat.
+    models/            -> Folder penyimpanan berkas biner .joblib hasil pembekuan Soal No 4.
+    requirements.txt   -> Daftar dependensi library (Sudah mencakup requests, matplotlib, dan seaborn).
+    Dockerfile         -> Berkas konfigurasi otomatisasi containerisasi Docker.
+
 ## Informasi Pengembang
 * **Pengembang          :** Mervin Fauzhan Atkly
 * **Program Studi       :** Teknik Informatika
